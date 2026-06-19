@@ -4,7 +4,7 @@ MATLAB implementation of the OCMWOA algorithm.
 
 ## Overview
 
-OCMWOA enhances the standard Whale Optimization Algorithm (WOA) with three novel mechanisms:
+OCMWOA enhances the standard Whale Optimization Algorithm (WOA) with two novel mechanisms:
 
 1. **Collaborative Subspace Mutation (CSM)** — Attention-guided subspace selection with Thompson-sampling-based strategy adaptation (orthogonal rotation vs. differential mutation within subspaces)
 2. **Orthogonal Learning (OL)** — Orthogonal experimental design for efficient global exploration and escaping local optima
